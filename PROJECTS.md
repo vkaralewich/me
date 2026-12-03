@@ -14,7 +14,9 @@
 
 ## From River Vale to Bergen County
 
-River Vale Streets began as a way for local first responders to learn street names. One drill shows a road on a map and asks you to identify it. Its successor, Know Your Streets, is in development, with offline practice across Bergen County’s 70 towns. The project page has a preview and links to the original iOS release. [Explore Know Your Streets](https://know-your-streets.web.app/).
+River Vale Streets began as a way for local first responders to learn street names. The app is now called **Know Your Streets**. On iPhone and iPad, you can practice offline in any of Bergen County’s 70 towns.
+
+Try **Drop a Pin** in a town you know. The app gives you a street name and asks you to place it on the map. Save a street you missed so you can practice it again. [Get Know Your Streets on the App Store](https://apps.apple.com/us/app/know-your-streets/id6462086759).
 
 ## For developers
 
