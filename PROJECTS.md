@@ -10,7 +10,7 @@
 | [FitCheck](https://drebe-a935a.web.app/) | Photograph an outfit, tag the pieces from your closet, and look back through your outfit calendar. |
 | [Prism](https://prismangles.com/) | Open the day’s news, compare how outlets cover a story, then follow a link to the original publisher. |
 | [MacroMates](https://macromates-app.web.app/) | Log meals, see how the day’s nutrition adds up, and share your food diary with invited friends. |
-| [Mini Scoreboard](https://scoreboard-90281.web.app/) | Keep score and run the game clock. A nearby paired screen can show the scoreboard while you operate the controls. |
+| [Mini Scoreboard](https://apps.apple.com/us/app/mini-scoreboard-game-clock/id1626358252) | Keep score for free across 12 sports. Track penalties in hockey or run the shot clock in basketball. With Pro, you can host a game on one Apple device and use another nearby as a display or remote. |
 
 ## From River Vale to Bergen County
 
