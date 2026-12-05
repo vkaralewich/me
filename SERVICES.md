@@ -14,6 +14,10 @@ I work with businesses that already know how to get a job done and want software
 
 [Software, portals, and websites](https://karalewich.com/software) · [AI and workflow automation](https://karalewich.com/ai-automation)
 
+## What happens after someone submits a form?
+
+Take a service request with a missing attachment. Who spots the gap, and where does the corrected file go? A portal can keep the request, its attachments, and the reviewer’s notes together so the next person can see what still needs attention. When planning a digital form, walk through one incomplete request alongside one that went smoothly. [Read the guide to turning a PDF into a working process](https://karalewich.com/news/turning-a-pdf-form-into-a-working-business-process).
+
 ## Starting a project
 
 Pick one recent example. What came in, who handled it, and where did they have to wait or copy something? We can use that walkthrough to choose a first piece to build. I also work with teams after launch as their processes change.
