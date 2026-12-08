@@ -6,6 +6,7 @@
 
 | App | What you can do |
 | --- | --- |
+| [Jersey Designer](https://apps.apple.com/us/app/jersey-designer/id6840486336) | Start with an unstriped hockey jersey, add your team’s colors to the sleeves and body, then rotate it to check how the bands line up. Save home and away versions or export a transparent PNG. |
 | [StoveWatch](https://stovewatch-app.web.app/) | Give each dish its own timer and steps. Try the kitchen demo by starting two foods and watching which one needs attention first. |
 | [FitCheck](https://drebe-a935a.web.app/) | Photograph an outfit, tag the pieces from your closet, and look back through your outfit calendar. |
 | [Prism](https://prismangles.com/) | Open the day’s news, compare how outlets cover a story, then follow a link to the original publisher. |
