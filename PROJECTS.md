@@ -12,6 +12,7 @@
 | [Prism](https://prismangles.com/) | Open the day’s news, compare how outlets cover a story, then follow a link to the original publisher. |
 | [MacroMates](https://macromates-app.web.app/) | Log meals, see how the day’s nutrition adds up, and share your food diary with invited friends. |
 | [Mini Scoreboard](https://apps.apple.com/us/app/mini-scoreboard-game-clock/id1626358252) | Keep score for free across 12 sports. Track penalties in hockey or run the shot clock in basketball. With Pro, you can host a game on one Apple device and use another nearby as a display or remote. |
+| [Orthodox Icons](https://apps.apple.com/us/app/orthodox-icons-home-widgets/id6836127408) | Place two widgets side by side on your Home Screen. Keep a favorite icon in one and let the other rotate daily through a collection you choose, such as icons of the Great Feasts. |
 
 ## From River Vale to Bergen County
 
