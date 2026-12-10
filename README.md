@@ -8,7 +8,8 @@ I build apps in New Jersey and run Karalewich, a software business. Some of my a
 
 | | Where to start |
 | --- | --- |
-| [Apps and projects](PROJECTS.md) | Try StoveWatch’s kitchen timer demo, browse FitCheck, or explore the calendar component I published for React Native. |
+| [Apps and projects](PROJECTS.md) | Try StoveWatch’s kitchen timer demo or browse FitCheck’s outfit calendar. |
+| [React Native calendar contribution](https://github.com/vkaralewich/react-native-month-view-calendar/commit/a93fc9f42e4ccb9ef05992605aa74f399c696fc4) | I added `cellStyles` to MonthViewCalendar. For example, `cellStyles={{ minHeight: 80 }}` gives each day at least 80 points of height for event labels. |
 | [Business services](SERVICES.md) | See how I approach quoting tools, customer portals, websites, and AI assistants that can point people back to a source. |
 | [Early projects](EARLY-PROJECTS.md) | Browse the original screenshots from River Vale Streets, Mini Hockey Scoreboard, and other early apps. |
 | [Engineering coursework](https://github.com/vkaralewich/ee322-labs) | Browse my EE322 engineering labs from Stevens. |
