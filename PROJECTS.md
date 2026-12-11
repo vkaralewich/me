@@ -7,7 +7,7 @@
 | App | What you can do |
 | --- | --- |
 | [Jersey Designer](https://apps.apple.com/us/app/jersey-designer/id6840486336) | Start with an unstriped hockey jersey, add your team’s colors to the sleeves and body, then rotate it to check how the bands line up. Save home and away versions or export a transparent PNG. |
-| [StoveWatch](https://stovewatch-app.web.app/) | Give each dish its own timer and steps. Try the kitchen demo by starting two foods and watching which one needs attention first. |
+| [StoveWatch](https://apps.apple.com/us/app/stovewatch-cooking-timer/id6468366172) | Need to stir a sauce every five minutes? Set a five-minute Quick Timer for three rounds to get a reminder at each stir. To see how timers for separate dishes work, try the [kitchen demo](https://stovewatch-app.web.app/). |
 | [FitCheck](https://drebe-a935a.web.app/) | Photograph an outfit, tag the pieces from your closet, and look back through your outfit calendar. |
 | [Prism](https://prismangles.com/) | Open the day’s news, compare how outlets cover a story, then follow a link to the original publisher. |
 | [MacroMates](https://macromates-app.web.app/) | Log meals, see how the day’s nutrition adds up, and share your food diary with invited friends. |
