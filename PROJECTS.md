@@ -14,6 +14,12 @@
 | [Mini Scoreboard](https://apps.apple.com/us/app/mini-scoreboard-game-clock/id1626358252) | Keep score for free across 12 sports. Track penalties in hockey or run the shot clock in basketball. With Pro, you can host a game on one Apple device and use another nearby as a display or remote. |
 | [Orthodox Icons](https://apps.apple.com/us/app/orthodox-icons-home-widgets/id6836127408) | Place two widgets side by side on your Home Screen. Keep a favorite icon in one and let the other rotate daily through a collection you choose, such as icons of the Great Feasts. |
 
+## StoveWatch
+
+<img src="https://stovewatch-app.web.app/assets/stovewatch-phone.png" width="360" alt="StoveWatch shows two stovetop timers side by side. Steak has 1:55 left on its first step and chicken has 7:57.">
+
+*Which pan needs attention first? The banner at the top names the next dish, while each burner shows its own countdown and heat setting. [Try the kitchen demo](https://stovewatch-app.web.app/).*
+
 ## FitCheck
 
 <img src="./3PhoneScreen.png" width="760" alt="Three early FitCheck screens show a friend’s outfit post, a daily outfit tagged with clothing items, and a closet organized by clothing type.">
