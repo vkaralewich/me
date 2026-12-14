@@ -14,6 +14,12 @@
 | [Mini Scoreboard](https://apps.apple.com/us/app/mini-scoreboard-game-clock/id1626358252) | Keep score for free across 12 sports. Track penalties in hockey or run the shot clock in basketball. With Pro, you can host a game on one Apple device and use another nearby as a display or remote. |
 | [Orthodox Icons](https://apps.apple.com/us/app/orthodox-icons-home-widgets/id6836127408) | Place two widgets side by side on your Home Screen. Keep a favorite icon in one and let the other rotate daily through a collection you choose, such as icons of the Great Feasts. |
 
+## MacroMates
+
+<img src="https://macromates-app.web.app/assets/hero.png" width="350" alt="MacroMates daily summary with 1,110 of 2,200 calories logged, 1,090 remaining, and totals of 71 g protein, 128 g carbs and 36 g fat.">
+
+*In this [MacroMates example](https://macromates-app.web.app/), the number inside the ring shows how many calories remain for the day. Under “On your plate,” you can see how much breakfast contributed to the total.*
+
 ## StoveWatch
 
 <img src="https://stovewatch-app.web.app/assets/stovewatch-phone.png" width="360" alt="StoveWatch shows two stovetop timers side by side. Steak has 1:55 left on its first step and chicken has 7:57.">
